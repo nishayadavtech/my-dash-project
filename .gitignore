@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# React build folders
+build/
+build-*/
+
+# Backend uploads
+PROJECT MVC/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# VS Code
+.vscode/
